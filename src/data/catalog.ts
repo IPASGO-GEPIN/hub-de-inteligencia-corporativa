@@ -29,7 +29,7 @@ export const catalog: CatalogItem[] = [
     fonte: 'Banco de dados COINI',
     periodicidade: 'Semanal',
     ultimaAtualizacao: '2026-08-28',
-    url: 'https://app.powerbi.com/groups/cb36f6bc-0d2a-45cb-8148-21acd9394c99/reports/0c43b870-1530-498d-8a7d-48d199bee128/9e6cfce15401904cac6e?experience=power-bi',
+    url: 'https://app.powerbi.com/groups/cb36f6bc-0d2a-45cb-8148-21acd9394c99/reports/0cc769f4-2cff-444c-89e6-72e2e6290379/9e6cfce15401904cac6e?experience=power-bi',
     destaque: true,
   },
   {
@@ -59,7 +59,7 @@ export const catalog: CatalogItem[] = [
     fonte: 'Banco de dados COINI',
     periodicidade: 'Semanal',
     ultimaAtualizacao: '2026-08-28',
-    url: 'https://app.powerbi.com/groups/cb36f6bc-0d2a-45cb-8148-21acd9394c99/reports/1da0d50d-b535-4c47-90c8-758759cb93e6/119b5df299982ad180b7?experience=power-bi',
+    url: 'https://app.powerbi.com/groups/cb36f6bc-0d2a-45cb-8148-21acd9394c99/reports/b73e662c-f906-454d-9e91-c85a495362f2/119b5df299982ad180b7?experience=power-bi',
     destaque: true,
   },
   {
