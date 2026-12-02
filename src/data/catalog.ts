@@ -539,7 +539,7 @@ export const catalog: CatalogItem[] = [
     fonte: 'Power BI — NIP',
     periodicidade: 'Diário',
     ultimaAtualizacao: '2026-09-02',
-    url: 'https://app.powerbi.com/groups/me/reports/ee41f2df-867a-4532-8221-d79616af0cd3/eb835b87ad12989c140b?experience=power-bi',
+    url: 'https://app.powerbi.com/groups/cb36f6bc-0d2a-45cb-8148-21acd9394c99/reports/186113ac-9b98-4b73-bb69-bebdc8290615/eb835b87ad12989c140b?experience=power-bi',
     destaque: true,
   },
   {
